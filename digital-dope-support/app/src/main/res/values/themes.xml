@@ -1,0 +1,8 @@
+<resources>
+    <!-- Splash: the brand background and the app icon, then the normal theme. -->
+    <style name="Theme.DigitalDopeSupport.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#FF0C111C</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="postSplashScreenTheme">@style/Theme.DigitalDopeSupport</item>
+    </style>
+</resources>

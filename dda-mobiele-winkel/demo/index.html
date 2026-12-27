@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>DDA Mobiele Winkel v1.3.0 — demo</title>
+<link rel="stylesheet" href="../assets/frontend.css" />
+<style>
+	body {
+		margin: 0;
+		padding: 24px 16px 48px;
+		background: #e7e3d8;
+		font-family: "Inter", "Segoe UI", Arial, Helvetica, sans-serif;
+		color: #1b211c;
+	}
+	.demo-note {
+		max-width: 430px;
+		margin: 0 auto 16px;
+		padding: 10px 12px;
+		background: #fff;
+		border-left: 4px solid #2f6b3a;
+		font-size: 13px;
+		line-height: 1.45;
+	}
+	.demo-note strong { display: block; margin-bottom: 2px; }
+	.demo-media {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		width: 100%;
+		height: 100%;
+		background: #e7e3d8;
+		color: #5d665e;
+		font-size: 12px;
+	}
+	.mw-product__media .demo-media { aspect-ratio: 1 / 1; }
+	.mw-brand .demo-media { height: 28px; background: #f1eee4; }
+	.mw-category__media .demo-media { aspect-ratio: 3 / 2; background: #e7e3d8; }
+</style>
+</head>
+<body>
+	<p class="demo-note"><strong>Demo met plaatsaanduidingen</strong>Deze pagina toont de vorm van de module. Echte producten, prijzen, categorieën en merken komen uit WooCommerce.</p>
+
+	<section class="mw-shop mw-shop--bar mw-bar-visible" aria-labelledby="demo-title">
+		<div class="mw-shell">
+			<p class="mw-announcement">Gratis ophalen in de winkel</p>
+
+			<header class="mw-header">
+				<a class="mw-logo" href="#demo-title"><span class="mw-logo__text">Growshop Sluis</span></a>
+				<div class="mw-header__actions">
+					<details class="mw-disclosure">
+						<summary class="mw-icon-button">
+							<span class="screen-reader-text">Zoeken</span>
+							<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><line x1="15.5" y1="15.5" x2="20" y2="20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+						</summary>
+						<div class="mw-search-wrap">
+							<form class="mw-search" role="search" method="get" action="#demo-title">
+								<label class="mw-search__label">Zoek in de winkel</label>
+								<div class="mw-search__row">
+									<input class="mw-search__input" type="search" name="s" aria-label="Zoek in de winkel" placeholder="Productnaam of merk" />
+									<button class="mw-search__submit" type="submit">Zoek</button>
+								</div>
+							</form>
+							<div class="mw-search__status" role="status" aria-live="polite">Demo: live zoeken werkt op de website.</div>
+						</div>
+					</details>
+					<a class="mw-cart" href="#demo-title"><span class="screen-reader-text">Winkelwagen</span><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M3 4h2l2.2 10.2a2 2 0 0 0 2 1.6h7.6a2 2 0 0 0 2-1.6L20 7H6.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9.5" cy="20" r="1.3" fill="currentColor"/><circle cx="17.5" cy="20" r="1.3" fill="currentColor"/></svg><span class="mw-cart-count">0</span></a>
+				</div>
+			</header>
+
+			<div class="mw-main">
+				<h2 class="screen-reader-text" id="demo-title">DDA Mobiele Winkel demo</h2>
+
+				<div class="mw-hero">
+					<div class="mw-hero__media"><span class="demo-media">Hero-afbeelding of video</span></div>
+					<div class="mw-hero__copy">
+						<p class="mw-hero__title">Alles voor je kweek</p>
+						<p class="mw-hero__text">Van lamp tot voeding. Bekijk het assortiment en haal je spullen op in de winkel.</p>
+						<a class="mw-button" href="#demo-producten">Bekijk het assortiment</a>
+					</div>
+				</div>
+
+				<section class="mw-section mw-brands" aria-labelledby="demo-merken">
+					<h2 class="mw-section__title" id="demo-merken">Merken in de winkel</h2>
+					<ul class="mw-brand-grid">
+						<li class="mw-brand"><span><span class="demo-media">Merklogo</span><span class="mw-brand__name">Merk A</span></span></li>
+						<li class="mw-brand"><span><span class="demo-media">Merklogo</span><span class="mw-brand__name">Merk B</span></span></li>
+						<li class="mw-brand"><span><span class="demo-media">Merklogo</span><span class="mw-brand__name">Merk C</span></span></li>
+					</ul>
+				</section>
+
+				<section class="mw-section" aria-labelledby="demo-categorieen">
+					<h2 class="mw-section__title" id="demo-categorieen">Categorieën</h2>
+					<ul class="mw-category-grid">
+						<li class="mw-category"><a href="#demo-producten"><span class="mw-category__media"><span class="demo-media">Categoriebeeld</span></span><span class="mw-category__name">Kweeklampen</span></a></li>
+						<li class="mw-category"><a href="#demo-producten"><span class="mw-category__media"><span class="demo-media">Categoriebeeld</span></span><span class="mw-category__name">Kweektenten</span></a></li>
+					</ul>
+				</section>
+
+				<section class="mw-section" aria-labelledby="demo-producten">
+					<div class="mw-section__head">
+						<h2 class="mw-section__title" id="demo-producten">Nieuw in de winkel</h2>
+						<a class="mw-section__link" href="#demo-producten">Alles</a>
+					</div>
+					<ul class="mw-products">
+						<li class="mw-product">
+							<a class="mw-product__media" href="#demo-producten"><span class="demo-media">Productfoto</span><span class="mw-badge">Aanbieding</span></a>
+							<div class="mw-product__body">
+								<p class="mw-product__stock">Op voorraad</p>
+								<h3 class="mw-product__name"><a href="#demo-producten">Productnaam</a></h3>
+								<p class="mw-product__price">Prijs</p>
+								<div class="mw-product__action"><span class="mw-add">In winkelwagen</span></div>
+							</div>
+						</li>
+						<li class="mw-product">
+							<a class="mw-product__media" href="#demo-producten"><span class="demo-media">Productfoto</span></a>
+							<div class="mw-product__body">
+								<p class="mw-product__stock">Op voorraad</p>
+								<h3 class="mw-product__name"><a href="#demo-producten">Productnaam</a></h3>
+								<p class="mw-product__price">Prijs</p>
+								<div class="mw-product__action"><span class="mw-add">In winkelwagen</span></div>
+							</div>
+						</li>
+						<li class="mw-product">
+							<a class="mw-product__media" href="#demo-producten"><span class="demo-media">Productfoto</span></a>
+							<div class="mw-product__body">
+								<p class="mw-product__stock">Op voorraad</p>
+								<h3 class="mw-product__name"><a href="#demo-producten">Productnaam</a></h3>
+								<p class="mw-product__price">Prijs</p>
+								<div class="mw-product__action"><span class="mw-add">In winkelwagen</span></div>
+							</div>
+						</li>
+						<li class="mw-product">
+							<a class="mw-product__media" href="#demo-producten"><span class="demo-media">Productfoto</span></a>
+							<div class="mw-product__body">
+								<p class="mw-product__stock">Op voorraad</p>
+								<h3 class="mw-product__name"><a href="#demo-producten">Productnaam</a></h3>
+								<p class="mw-product__price">Prijs</p>
+								<div class="mw-product__action"><span class="mw-add">In winkelwagen</span></div>
+							</div>
+						</li>
+					</ul>
+				</section>
+			</div>
+
+			<footer class="mw-footer">
+				<p class="mw-footer__tagline">Kweekbenodigdheden uit Sluis</p>
+				<p>De Heksenketel en Growshop Sluis, Plompe Toren 5, Sluis.</p>
+			</footer>
+
+			<div class="mw-sticky is-visible">
+				<a class="mw-sticky__cart" href="#demo-title"><span>Winkelwagen <span class="mw-cart-count">0</span></span></a>
+			</div>
+		</div>
+	</section>
+</body>
+</html>

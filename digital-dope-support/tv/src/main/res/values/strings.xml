@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">DDA TV Receiver</string>
+    <string name="accessibility_service_description">Hiermee kan DDA TV Receiver afstandsbedieningscommando’s (zoals navigatie, tekst invoeren en acties) uitvoeren op uw Android TV wanneer u dit toestaat. Alleen gebruiken met uw eigen gekoppelde DDA-app.</string>
+</resources>

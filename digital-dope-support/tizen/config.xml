@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<widget xmlns="http://www.w3.org/ns/widgets"
+        xmlns:tizen="http://tizen.org/ns/widgets"
+        id="http://digitaldope.nl/askhelp"
+        version="0.1.3"
+        viewmodes="maximized">
+
+    <tizen:application id="DdaAskHelp.AskHelpDDA"
+                       package="DdaAskHelp"
+                       required_version="5.5"/>
+
+    <content src="index.html"/>
+
+    <feature name="http://tizen.org/feature/network.internet"/>
+
+    <name>ASK HELP DDA TV</name>
+    <description>Chat met support van Digital Dope Advisors op je Samsung-tv.</description>
+    <author href="https://digitaldope.nl" email="deusdust@protonmail.com">Digital Dope Advisors</author>
+    <license>Proprietary</license>
+    <icon src="icon.png"/>
+
+    <access origin="https://identitytoolkit.googleapis.com" subdomains="true"/>
+    <access origin="https://securetoken.googleapis.com" subdomains="true"/>
+    <access origin="https://firestore.googleapis.com" subdomains="true"/>
+
+    <tizen:privilege name="http://tizen.org/privilege/internet"/>
+    <tizen:privilege name="http://tizen.org/privilege/tv.inputdevice"/>
+    <tizen:profile name="tv-samsung"/>
+    <tizen:setting screen-orientation="landscape"
+                   context-menu="disable"
+                   background-support="disable"
+                   encryption="disable"
+                   install-location="auto"
+                   hwkey-event="enable"/>
+</widget>

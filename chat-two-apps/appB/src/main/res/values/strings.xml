@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">DDA Ask Help</string>
+    <string name="channel_name">DDA Ask Help</string>
+    <string name="header_title">DDA Ask Help</string>
+    <string name="header_subtitle">Beantwoord vragen vanuit DDA Support</string>
+    <string name="status_ready">Klaar om supportvragen te ontvangen</string>
+    <string name="status_sending">Antwoord verzenden…</string>
+    <string name="status_sent">Antwoord afgeleverd aan DDA Support</string>
+    <string name="status_received">Nieuwe vraag van DDA Support</string>
+    <string name="status_missing_peer">DDA Support is niet geïnstalleerd op dit apparaat.</string>
+    <string name="empty_state">Wacht op een vraag vanuit DDA Support. Antwoorden komen bij de gebruiker terecht.</string>
+    <string name="hint_message">Typ een antwoord…</string>
+    <string name="send">Versturen</string>
+    <string name="quick_1">We kijken ernaar</string>
+    <string name="quick_2">Kun je meer details geven?</string>
+    <string name="quick_3">Het is opgelost</string>
+    <string name="you_label">Medewerker</string>
+    <string name="peer_label">Klant</string>
+    <string name="time_now">nu</string>
+    <string name="peer_app">DDA Support</string>
+    <string name="composer_label">Antwoord</string>
+    <string name="notif_channel_messages">Berichten</string>
+    <string name="notif_channel_updates">Updates</string>
+    <string name="notif_new_message">Nieuw bericht van DDA Support</string>
+    <string name="notif_open">Openen</string>
+    <string name="update_check">Controleer op updates</string>
+    <string name="update_checking">Controleren op updates…</string>
+    <string name="update_available">Update beschikbaar</string>
+    <string name="update_now">Update nu</string>
+    <string name="update_latest">Je gebruikt de nieuwste versie</string>
+    <string name="update_failed">Updatecontrole mislukt. Controleer je verbinding.</string>
+    <string name="update_no_server">Geen update-server ingesteld.</string>
+</resources>

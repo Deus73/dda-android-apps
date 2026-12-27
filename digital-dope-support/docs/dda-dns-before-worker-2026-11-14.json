@@ -1,0 +1,18 @@
+{
+  "zone": "digitaldopeadvisors.com",
+  "records": [
+    {"type":"A","name":"digitaldopeadvisors.com","content":"147.93.88.114","proxied":false,"ttl":1},
+    {"type":"A","name":"ftp.digitaldopeadvisors.com","content":"147.93.88.114","proxied":false,"ttl":1},
+    {"type":"AAAA","name":"digitaldopeadvisors.com","content":"2a02:4780:27:1371:0:2f2c:b453:8","proxied":false,"ttl":1},
+    {"type":"CNAME","name":"autoconfig.digitaldopeadvisors.com","content":"autoconfig.mail.hostinger.com","proxied":false,"ttl":1},
+    {"type":"CNAME","name":"autodiscover.digitaldopeadvisors.com","content":"autodiscover.mail.hostinger.com","proxied":false,"ttl":1},
+    {"type":"CNAME","name":"help.digitaldopeadvisors.com","content":"ask-for-help-dda.pages.dev","proxied":true,"ttl":1},
+    {"type":"CNAME","name":"hostingermail-a._domainkey.digitaldopeadvisors.com","content":"hostingermail-a.dkim.mail.hostinger.com","proxied":false,"ttl":1},
+    {"type":"CNAME","name":"hostingermail-b._domainkey.digitaldopeadvisors.com","content":"hostingermail-b.dkim.mail.hostinger.com","proxied":false,"ttl":1},
+    {"type":"CNAME","name":"hostingermail-c._domainkey.digitaldopeadvisors.com","content":"hostingermail-c.dkim.mail.hostinger.com","proxied":false,"ttl":1},
+    {"type":"CNAME","name":"www.digitaldopeadvisors.com","content":"digitaldopeadvisors.com","proxied":false,"ttl":1},
+    {"type":"MX","name":"digitaldopeadvisors.com","content":"mx2.hostinger.com","priority":10,"proxied":false,"ttl":1},
+    {"type":"MX","name":"digitaldopeadvisors.com","content":"mx1.hostinger.com","priority":5,"proxied":false,"ttl":1}
+  ],
+  "rollback": "Restore only the help CNAME to ask-for-help-dda.pages.dev, proxied. The Pages certificate gate remains closed. Never change the other records as part of this rollback."
+}

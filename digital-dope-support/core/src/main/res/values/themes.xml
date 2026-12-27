@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.DigitalDopeSupport" parent="android:Theme.Material.NoActionBar" />
+</resources>

@@ -1,0 +1,142 @@
+{
+  "project_info": {
+    "project_number": "444020167650",
+    "project_id": "digital-dope-advisors-support",
+    "storage_bucket": "digital-dope-advisors-support.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:444020167650:android:ceda22d4350b97cd43dfbb",
+        "android_client_info": {
+          "package_name": "com.digitaldope.support"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "444020167650-l0pb4ghp0fknu1o7dge6rgp7ubror7op.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.digitaldope.support",
+            "certificate_hash": "0f30fe7e0f2caf565cd94578f7954b48bc75283c"
+          }
+        },
+        {
+          "client_id": "444020167650-4qmv0r3gj5918nt2fooh9ue5kv201bia.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDSe-PreSqtTQnTPjF2Hna1jSXyHW65BVI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "444020167650-4qmv0r3gj5918nt2fooh9ue5kv201bia.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:444020167650:android:eb861c7a4ae9bbd643dfbb",
+        "android_client_info": {
+          "package_name": "com.digitaldope.support.askformelite"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "444020167650-4qmv0r3gj5918nt2fooh9ue5kv201bia.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDSe-PreSqtTQnTPjF2Hna1jSXyHW65BVI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "444020167650-4qmv0r3gj5918nt2fooh9ue5kv201bia.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:444020167650:android:9894747e3b0c144843dfbb",
+        "android_client_info": {
+          "package_name": "com.digitaldope.support.staff"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "444020167650-mc4tlsdedrb0hck5jdqmoi0j115rr9fp.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.digitaldope.support.staff",
+            "certificate_hash": "0f30fe7e0f2caf565cd94578f7954b48bc75283c"
+          }
+        },
+        {
+          "client_id": "444020167650-4qmv0r3gj5918nt2fooh9ue5kv201bia.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDSe-PreSqtTQnTPjF2Hna1jSXyHW65BVI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "444020167650-4qmv0r3gj5918nt2fooh9ue5kv201bia.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:444020167650:android:3c8d53fb8e32ca1943dfbb",
+        "android_client_info": {
+          "package_name": "com.digitaldope.support.supportlite"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "444020167650-4qmv0r3gj5918nt2fooh9ue5kv201bia.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDSe-PreSqtTQnTPjF2Hna1jSXyHW65BVI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "444020167650-4qmv0r3gj5918nt2fooh9ue5kv201bia.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

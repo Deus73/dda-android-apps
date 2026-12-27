@@ -1,0 +1,317 @@
+Basis en navigatie	Huidige map	pwd	coreutils findutils file tree
+Basis en navigatie	Bestanden	ls	
+Basis en navigatie	Ook verborgen bestanden	ls -la	
+Basis en navigatie	Leesbare groottes	ls -lh	
+Basis en navigatie	Thuismap	cd ~	coreutils findutils file tree
+Basis en navigatie	Bovenliggende map	cd ..	coreutils findutils file tree
+Basis en navigatie	Vorige map	cd -	
+Basis en navigatie	Mappen maken	mkdir -p demo/sub	
+Basis en navigatie	Leeg bestand maken	touch test.txt	coreutils findutils file tree
+Basis en navigatie	Kopiëren	cp test.txt kopie.txt	
+Basis en navigatie	Map kopiëren	cp -r demo demo2	
+Basis en navigatie	Hernoemen	mv kopie.txt nieuw.txt	
+Basis en navigatie	Interactief verwijderen	rm -i nieuw.txt	
+Basis en navigatie	Lege map verwijderen	rmdir lege_map	
+Basis en navigatie	Bestand tonen	cat test.txt	
+Basis en navigatie	Bladeren	less test.txt	
+Basis en navigatie	Eerste regels	head -n 10 test.txt	
+Basis en navigatie	Laatste regels	tail -n 10 test.txt	
+Basis en navigatie	Regels tellen	wc -l test.txt	
+Basis en navigatie	Scherm wissen	clear	coreutils findutils file tree
+Basis en navigatie	Geschiedenis	history	coreutils findutils file tree
+Basis en navigatie	Commando identificeren	type ls	
+Basis en navigatie	Zoek uitvoerbaar bestand	command -v python	
+Basis en navigatie	Handleiding indien beschikbaar	man ls	
+Basis en navigatie	Hulp	ls --help	
+Pakketten en repositories	Pakketindex verversen	pkg update	
+Pakketten en repositories	Pakketten bijwerken	pkg upgrade	
+Pakketten en repositories	Git installeren	pkg install git	
+Pakketten en repositories	Pakket verwijderen	pkg uninstall git	
+Pakketten en repositories	Pakket zoeken	pkg search python	
+Pakketten en repositories	Geïnstalleerde pakketten	pkg list-installed	
+Pakketten en repositories	Alle pakketten	pkg list-all	
+Pakketten en repositories	Pakketinfo	pkg show python	
+Pakketten en repositories	APT-pakketinfo	apt show curl	
+Pakketten en repositories	Updates bekijken	apt list --upgradable	
+Pakketten en repositories	Ongebruikte afhankelijkheden	apt autoremove	
+Pakketten en repositories	Cache opruimen	apt clean	
+Pakketten en repositories	DPKG-overzicht	dpkg -l	
+Pakketten en repositories	Pakketbestanden	dpkg -L bash	
+Pakketten en repositories	Bestandseigenaar	dpkg -S /data/data/com.termux/files/usr/bin/bash	
+Pakketten en repositories	Mirror kiezen	termux-change-repo	
+Pakketten en repositories	Termux-hulpmiddelen	pkg install termux-tools	
+Pakketten en repositories	Man-pagina's	pkg install man	
+Pakketten en repositories	Versies en bron	apt-cache policy python	
+Bestanden en opslag	Opslagtoestemming aanvragen	termux-setup-storage	tar zip unzip gzip xz-utils rsync
+Bestanden en opslag	Android opslagkoppelingen	ls ~/storage	
+Bestanden en opslag	Downloads openen	cd ~/storage/downloads	
+Bestanden en opslag	Vrije ruimte	df -h	coreutils findutils file tree
+Bestanden en opslag	Grootte thuismap	du -sh ~	htop procps tmux lsof
+Bestanden en opslag	Grootte per item	du -sh *	
+Bestanden en opslag	Bestanden zoeken	find . -type f	findutils ripgrep diffutils coreutils
+Bestanden en opslag	Afbeeldingen zoeken	find . -iname '*.jpg'	
+Bestanden en opslag	Grote bestanden	find . -size +100M	
+Bestanden en opslag	Metadata	stat test.txt	coreutils findutils file tree
+Bestanden en opslag	Type bepalen	file test.txt	coreutils findutils file tree
+Bestanden en opslag	SHA256	sha256sum test.txt	
+Bestanden en opslag	MD5 alleen voor integriteit, niet beveiliging	md5sum test.txt	
+Bestanden en opslag	Sorteren	sort test.txt	
+Bestanden en opslag	Opeenvolgende dubbelen	uniq test.txt	
+Bestanden en opslag	uniq -c|Frequenties	sort test.txt	
+Bestanden en opslag	Eerste veld	cut -d: -f1 /etc/passwd	findutils ripgrep diffutils coreutils
+Bestanden en opslag	Hoofdletters	tr 'a-z' 'A-Z' < test.txt	
+Bestanden en opslag	Regels selecteren	sed -n '1,20p' test.txt	
+Bestanden en opslag	Tekst zoeken	grep -n 'woord' test.txt	
+Bestanden en opslag	Recursief zoeken	grep -R 'TODO' .	
+Bestanden en opslag	Sneller zoeken	rg 'TODO' .	
+Bestanden en opslag	Boomweergave	tree -L 2	coreutils findutils file tree
+Bestanden en opslag	Absoluut pad	realpath test.txt	
+Archieven en backups	TAR.GZ maken	tar -czf backup.tar.gz map/	
+Archieven en backups	Inhoud bekijken	tar -tzf backup.tar.gz	tar zip unzip gzip xz-utils rsync
+Archieven en backups	Uitpakken	tar -xzf backup.tar.gz	tar zip unzip gzip xz-utils rsync
+Archieven en backups	XZ-archief	tar -cJf backup.tar.xz map/	
+Archieven en backups	XZ uitpakken	tar -xJf backup.tar.xz	
+Archieven en backups	ZIP maken	zip -r backup.zip map/	
+Archieven en backups	ZIP bekijken	unzip -l backup.zip	tar zip unzip gzip xz-utils rsync
+Archieven en backups	ZIP uitpakken	unzip backup.zip	tar zip unzip gzip xz-utils rsync
+Archieven en backups	GZIP maken	gzip -k test.txt	
+Archieven en backups	GZIP uitpakken	gunzip test.txt.gz	
+Archieven en backups	XZ maken	xz -k test.txt	
+Archieven en backups	XZ uitpakken	unxz test.txt.xz	
+Archieven en backups	Synchroniseren	rsync -avh bron/ doel/	tar zip unzip gzip xz-utils rsync
+Archieven en backups	Droog testen	rsync -avhn bron/ doel/	tar zip unzip gzip xz-utils rsync
+Archieven en backups	Metadata behouden	cp -a map map-backup	
+Archieven en backups	Checksum opslaan	sha256sum backup.zip > backup.sha256	
+Archieven en backups	Checksum verifiëren	sha256sum -c backup.sha256	
+Processen en prestaties	Kernelinformatie	uname -a	coreutils findutils file tree
+Processen en prestaties	Uptime	uptime	coreutils findutils file tree
+Processen en prestaties	Datum	date	coreutils findutils file tree
+Processen en prestaties	UTC	date -u	
+Processen en prestaties	Gebruiker	whoami	coreutils findutils file tree
+Processen en prestaties	UID en groepen	id	coreutils findutils file tree
+Processen en prestaties	Processen	ps -ef	htop procps tmux lsof
+Processen en prestaties	Live processen	top	htop procps tmux lsof
+Processen en prestaties	Interactief procesoverzicht	htop	htop procps tmux lsof
+Processen en prestaties	Proces zoeken	pgrep -a python	htop procps tmux lsof
+Processen en prestaties	Eigen script stoppen, controleer eerst	pkill -f 'mijn_script.py'	
+Processen en prestaties	Proces netjes stoppen	kill -TERM 12345	
+Processen en prestaties	Shelltaken	jobs	
+Processen en prestaties	Taak naar achtergrond	bg %1	
+Processen en prestaties	Taak voorgrond	fg %1	
+Processen en prestaties	Geheugen indien beschikbaar	free -h	procps
+Processen en prestaties	Kernelgeheugen	cat /proc/meminfo	procps
+Processen en prestaties	Aantal CPU's	nproc	
+Processen en prestaties	Paginagrootte	getconf PAGE_SIZE	
+Processen en prestaties	Omgevingsvariabelen	env	procps
+Processen en prestaties	PATH	printenv PATH	
+Processen en prestaties	Looptijd meten	time python --version	
+Netwerk en DNS	Interfaces (Android kan beperken)	ip addr	iproute2 net-tools dnsutils traceroute curl openssl
+Netwerk en DNS	Routes (Android kan beperken)	ip route	iproute2 net-tools dnsutils traceroute curl openssl
+Netwerk en DNS	Buren (Android kan beperken)	ip neigh	iproute2 net-tools dnsutils traceroute curl openssl
+Netwerk en DNS	Bereikbaarheid	ping -c 4 1.1.1.1	iproute2 net-tools dnsutils traceroute curl openssl
+Netwerk en DNS	DNS en bereikbaarheid	ping -c 4 example.com	iproute2 net-tools dnsutils traceroute curl openssl
+Netwerk en DNS	DNS	dig example.com	iproute2 net-tools dnsutils traceroute curl openssl
+Netwerk en DNS	Mailservers	dig example.com MX	iproute2 net-tools dnsutils traceroute curl openssl
+Netwerk en DNS	TXT-records	dig example.com TXT	iproute2 net-tools dnsutils traceroute curl openssl
+Netwerk en DNS	IPv6	dig example.com AAAA	iproute2 net-tools dnsutils traceroute curl openssl
+Netwerk en DNS	Andere resolver	dig @1.1.1.1 example.com	nmap netcat-openbsd curl openssl
+Netwerk en DNS	Reverse DNS	dig -x 8.8.8.8	iproute2 net-tools dnsutils traceroute curl openssl
+Netwerk en DNS	DNS alternatief	nslookup example.com	iproute2 net-tools dnsutils traceroute curl openssl
+Netwerk en DNS	DNS kort	host example.com	iproute2 net-tools dnsutils traceroute curl openssl
+Netwerk en DNS	Netwerkroute	traceroute example.com	iproute2 net-tools dnsutils traceroute curl openssl
+Netwerk en DNS	HTTP headers	curl -I https://example.com	iproute2 net-tools dnsutils traceroute curl openssl
+Netwerk en DNS	Pagina ophalen	curl -L https://example.com	
+Netwerk en DNS	Publiek IP via derde partij	curl -sS https://api.ipify.org	
+Netwerk en DNS	Statuscode	curl -w '%{http_code}' -o /dev/null -s https://example.com	
+Netwerk en DNS	Download	wget -O pagina.html https://example.com	
+Netwerk en DNS	TLS onderzoeken	openssl s_client -connect example.com:443 -servername example.com	
+Netwerk en DNS	Sockets voor zover toegestaan	ss -tuln	iproute2 net-tools dnsutils traceroute curl openssl
+Netwerk en DNS	Naamresolutie	getent hosts example.com	iproute2 net-tools dnsutils traceroute curl openssl
+Netwerk en DNS	Timeout instellen	curl --connect-timeout 5 -I https://example.com	
+Netwerkcontrole eigen systemen	TCP-connectscan eigen router	nmap -sT 192.168.1.1	nmap netcat-openbsd curl openssl
+Netwerkcontrole eigen systemen	Poorten eigen host	nmap -sT -p 22,80,443 192.168.1.10	nmap netcat-openbsd curl openssl
+Netwerkcontrole eigen systemen	Dienstversies eigen host	nmap -sT -sV 192.168.1.10	nmap netcat-openbsd curl openssl
+Netwerkcontrole eigen systemen	Open TCP-poorten	nmap -sT --open 192.168.1.10	nmap netcat-openbsd curl openssl
+Netwerkcontrole eigen systemen	Hostdetectie overslaan	nmap -Pn -sT 192.168.1.10	
+Netwerkcontrole eigen systemen	Bereik TCP-poorten	nmap -sT -p 1-1000 192.168.1.10	
+Netwerkcontrole eigen systemen	TCP-verbinding testen	nc -vz 192.168.1.10 22	nmap netcat-openbsd curl openssl
+Netwerkcontrole eigen systemen	Lokale TCP listener	nc -l 127.0.0.1 9000	
+Netwerkcontrole eigen systemen	Lokale webserver testen	curl -v http://127.0.0.1:8000	
+Netwerkcontrole eigen systemen	Lokale bestandsserver	python -m http.server 8000 --bind 127.0.0.1	openssh rsync python tmux
+Netwerkcontrole eigen systemen	Certificaat inspecteren	openssl x509 -in cert.pem -text -noout	
+Netwerkcontrole eigen systemen	SHA256 OpenSSL	openssl dgst -sha256 test.txt	
+Netwerkcontrole eigen systemen	Netwerkperformanceserver op eigen netwerk	iperf3 -s	
+Netwerkcontrole eigen systemen	Netwerksnelheid naar eigen server	iperf3 -c 192.168.1.10	
+Netwerkcontrole eigen systemen	SSH diagnose	ssh -v gebruiker@192.168.1.10	openssh rsync python tmux
+SSH en externe servers	Sleutel maken	ssh-keygen -t ed25519	openssh rsync python tmux
+SSH en externe servers	SSH login	ssh gebruiker@server.example	
+SSH en externe servers	Andere poort	ssh -p 2222 gebruiker@server.example	
+SSH en externe servers	Sleutel kiezen	ssh -i ~/.ssh/id_ed25519 gebruiker@server.example	
+SSH en externe servers	Debug SSH	ssh -v gebruiker@server.example	
+SSH en externe servers	Lokale tunnel	ssh -L 8080:127.0.0.1:80 gebruiker@server.example	
+SSH en externe servers	Databasetunnel	ssh -N -L 5433:127.0.0.1:5432 gebruiker@server.example	
+SSH en externe servers	Upload	scp bestand.txt gebruiker@server.example:~/	
+SSH en externe servers	Download	scp gebruiker@server.example:~/bestand.txt .	
+SSH en externe servers	Map uploaden	scp -r map gebruiker@server.example:~/	
+SSH en externe servers	SFTP	sftp gebruiker@server.example	
+SSH en externe servers	Remote sync	rsync -avh map/ gebruiker@server.example:~/map/	
+SSH en externe servers	Remote droog testen	rsync -avhn map/ gebruiker@server.example:~/map/	
+SSH en externe servers	SSH-server Termux starten	sshd	openssh rsync python tmux
+SSH en externe servers	SSH-serverproces	pgrep -a sshd	openssh rsync python tmux
+SSH en externe servers	Fingerprint	ssh-keygen -lf ~/.ssh/id_ed25519.pub	openssh rsync python tmux
+SSH en externe servers	Effectieve SSH-config	ssh -G server.example	
+Git en GitHub	Versie	git --version	git
+Git en GitHub	Repository maken	git init	git
+Git en GitHub	Publieke repo ophalen	git clone https://github.com/termux/termux-app.git	git
+Git en GitHub	Status	git status	git
+Git en GitHub	Bestand toevoegen	git add bestand.txt	
+Git en GitHub	Interactief stagen	git add -p	
+Git en GitHub	Wijzigingen	git diff	git
+Git en GitHub	Staged verschillen	git diff --staged	
+Git en GitHub	Commit	git commit -m 'Update'	
+Git en GitHub	Geschiedenis	git log --oneline -10	git
+Git en GitHub	Branches	git branch	
+Git en GitHub	Alle branches	git branch -a	git
+Git en GitHub	Nieuwe branch	git switch -c feature	
+Git en GitHub	Branch wisselen	git switch main	
+Git en GitHub	Remote ophalen	git fetch	
+Git en GitHub	Veilig fast-forward	git pull --ff-only	git
+Git en GitHub	Remotes	git remote -v	git
+Git en GitHub	Werk tijdelijk opbergen	git stash	
+Git en GitHub	Werk terugzetten	git stash pop	
+Git en GitHub	Tags	git tag	
+Git en GitHub	Laatste commit	git show HEAD	
+Python en programmeren	Python-versie	python --version	python nodejs clang make jq shellcheck
+Python en programmeren	Snelle berekening	python -c 'print(2+2)'	
+Python en programmeren	Script draaien	python script.py	
+Python en programmeren	Virtuele omgeving	python -m venv .venv	python nodejs clang make jq shellcheck
+Python en programmeren	Omgeving activeren	source .venv/bin/activate	python nodejs clang make jq shellcheck
+Python en programmeren	Omgeving verlaten	deactivate	
+Python en programmeren	Python-pakketten	python -m pip list	python nodejs clang make jq shellcheck
+Python en programmeren	Pakket in actieve omgeving	python -m pip install requests	
+Python en programmeren	Pakketinfo	python -m pip show requests	
+Python en programmeren	JSON formatteren	python -m json.tool bestand.json	python nodejs clang make jq shellcheck
+Python en programmeren	Webserver	python -m http.server 8000 --bind 127.0.0.1	openssh rsync python tmux
+Python en programmeren	Node-versie	node --version	python nodejs clang make jq shellcheck
+Python en programmeren	JavaScript	node -e 'console.log(2+2)'	
+Python en programmeren	NPM-versie	npm --version	python nodejs clang make jq shellcheck
+Python en programmeren	Project starten	npm init -y	python nodejs clang make jq shellcheck
+Python en programmeren	Afhankelijkheden	npm install	python nodejs clang make jq shellcheck
+Python en programmeren	Scripts tonen	npm run	
+Python en programmeren	C compiler	clang --version	python nodejs clang make jq shellcheck
+Python en programmeren	C compileren	clang hello.c -o hello	
+Python en programmeren	Make	make --version	python nodejs clang make jq shellcheck
+Python en programmeren	Bash syntaxcheck	bash -n script.sh	python nodejs clang make jq shellcheck
+Python en programmeren	Shell lint indien geïnstalleerd	shellcheck script.sh	python nodejs clang make jq shellcheck
+Android en Termux API	Termux-diagnose	termux-info	
+Android en Termux API	Batterij	termux-battery-status	termux-api
+Android en Termux API	Wifi verbinding	termux-wifi-connectioninfo	termux-api
+Android en Termux API	Wifi scan, locatiepermissie	termux-wifi-scaninfo	termux-api
+Android en Termux API	Telefooninfo	termux-telephony-deviceinfo	termux-api
+Android en Termux API	Cell info	termux-telephony-cellinfo	termux-api
+Android en Termux API	Sensoren	termux-sensor -l	termux-api
+Android en Termux API	Locatie	termux-location	termux-api
+Android en Termux API	Camera-informatie	termux-camera-info	termux-api
+Android en Termux API	Zaklamp aan	termux-torch on	termux-api
+Android en Termux API	Zaklamp uit	termux-torch off	termux-api
+Android en Termux API	Trillen	termux-vibrate -d 300	termux-api
+Android en Termux API	Helderheid	termux-brightness 100	termux-api
+Android en Termux API	Volumestatus	termux-volume	termux-api
+Android en Termux API	Klembord lezen	termux-clipboard-get	termux-api
+Android en Termux API	Klembord schrijven	termux-clipboard-set 'Hallo'	
+Android en Termux API	Notificatie	termux-notification -t 'Test' -c 'Gereed'	
+Android en Termux API	Toast	termux-toast 'Gereed'	
+Android en Termux API	Dialoog	termux-dialog	termux-api
+Android en Termux API	Browser openen	termux-open-url https://termux.dev	termux-api
+Android en Termux API	Bestand delen	termux-share -a send test.txt	
+Android en Termux API	Media-informatie	termux-media-player info	termux-api
+Android en Termux API	Wake-lock	termux-wake-lock	termux-api
+Android en Termux API	Wake-lock opheffen	termux-wake-unlock	termux-api
+Android en Termux API	SMS indien Android en permissies toestaan	termux-sms-list -l 5	termux-api
+Android en Termux API	Contacten indien toegestaan	termux-contact-list	termux-api
+Android systeemanalyse	Model	getprop ro.product.model	procps
+Android systeemanalyse	Fabrikant	getprop ro.product.manufacturer	procps
+Android systeemanalyse	Android-versie	getprop ro.build.version.release	procps
+Android systeemanalyse	API niveau	getprop ro.build.version.sdk	procps
+Android systeemanalyse	CPU ABI	getprop ro.product.cpu.abi	procps
+Android systeemanalyse	Hardware-identificatie	getprop ro.hardware	procps
+Android systeemanalyse	Build fingerprint	getprop ro.build.fingerprint	procps
+Android systeemanalyse	Serienummer meestal afgeschermd	getprop ro.serialno	
+Android systeemanalyse	grep -i bluetooth|Bluetooth eigenschappen	getprop	
+Android systeemanalyse	Bluetooth instelling indien toegestaan	settings get global bluetooth_on	
+Android systeemanalyse	Helderheid indien toegestaan	settings get system screen_brightness	procps
+Android systeemanalyse	Batterijservice indien toegestaan	dumpsys battery	procps
+Android systeemanalyse	Toegankelijke logs	logcat -d -t 100	procps
+Android systeemanalyse	Kernelversie	cat /proc/version	procps
+Android systeemanalyse	CPU-informatie	cat /proc/cpuinfo	procps
+Android systeemanalyse	Thermische sensoren indien zichtbaar	ls /sys/class/thermal	
+Android systeemanalyse	Stroombronnen indien zichtbaar	ls /sys/class/power_supply	
+Android systeemanalyse	Android intent indien toegestaan	am start -a android.intent.action.VIEW -d https://example.com	
+JSON, tekst en automatisering	JSON netjes	jq . bestand.json	python nodejs clang make jq shellcheck
+JSON, tekst en automatisering	Veld ophalen	jq -r '.name' bestand.json	
+JSON, tekst en automatisering	Sleutels	jq 'keys' bestand.json	
+JSON, tekst en automatisering	Lengte	jq 'length' bestand.json	
+JSON, tekst en automatisering	Regels printen	printf '%s' a b c	
+JSON, tekst en automatisering	Thuismapvariabele	echo "$HOME"	
+JSON, tekst en automatisering	Reeks	seq 1 10	coreutils
+JSON, tekst en automatisering	head -n 3|Herhaling	yes test	
+JSON, tekst en automatisering	Eerste kolom	awk '{print $1}' test.txt	
+JSON, tekst en automatisering	Regels tellen	awk 'END{print NR}' test.txt	
+JSON, tekst en automatisering	Kolommen samenvoegen	paste bestand1 bestand2	
+JSON, tekst en automatisering	Gemeenschappelijke regels	comm -12 gesorteerd1 gesorteerd2	
+JSON, tekst en automatisering	Verschil	diff -u oud.txt nieuw.txt	findutils ripgrep diffutils coreutils
+JSON, tekst en automatisering	Binair vergelijken	cmp bestand1 bestand2	
+JSON, tekst en automatisering	Argumenten verwerken	xargs -n 1 echo < lijst.txt	
+JSON, tekst en automatisering	Output tonen en opslaan	tee output.txt	
+JSON, tekst en automatisering	Datumformaat	date +%F	coreutils
+JSON, tekst en automatisering	Wachten	sleep 2	coreutils
+JSON, tekst en automatisering	Tijdslimiet	timeout 5 ping 1.1.1.1	coreutils
+JSON, tekst en automatisering	Crontab als cronie geïnstalleerd	crontab -l	coreutils
+JSON, tekst en automatisering	Shell trace	bash -x script.sh	
+Media en afbeeldingen	FFmpeg-versie	ffmpeg -version	ffmpeg imagemagick exiftool mediainfo
+Media en afbeeldingen	Mediainfo	ffprobe video.mp4	
+Media en afbeeldingen	Container wisselen indien compatibel	ffmpeg -i input.mp4 -c copy output.mkv	
+Media en afbeeldingen	Audio extraheren	ffmpeg -i input.mp4 -vn audio.mp3	ffmpeg imagemagick exiftool mediainfo
+Media en afbeeldingen	Frame opslaan	ffmpeg -i input.mp4 -ss 00:00:05 -frames:v 1 frame.jpg	
+Media en afbeeldingen	Video verkleinen	ffmpeg -i input.mp4 -vf scale=1280:-2 output.mp4	ffmpeg imagemagick exiftool mediainfo
+Media en afbeeldingen	Audio converteren	ffmpeg -i input.wav output.mp3	ffmpeg imagemagick exiftool mediainfo
+Media en afbeeldingen	Eerste tien seconden	ffmpeg -i input.mp4 -t 10 clip.mp4	
+Media en afbeeldingen	Audio verwijderen	ffmpeg -i input.mp4 -an zonder_audio.mp4	
+Media en afbeeldingen	H264 comprimeren als encoder beschikbaar	ffmpeg -i input.mp4 -c:v libx264 -crf 28 output.mp4	ffmpeg imagemagick exiftool mediainfo
+Media en afbeeldingen	Afbeelding schalen	ffmpeg -i input.jpg -vf scale=800:-1 output.png	
+Media en afbeeldingen	Duur bekijken	ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1 input.mp4	
+Media en afbeeldingen	Frames per seconde	ffmpeg -i input.mp4 -vf fps=1 frame-%03d.jpg	
+Media en afbeeldingen	Testtoon genereren	ffmpeg -f lavfi -i sine=frequency=440:duration=2 toon.wav	
+Linux omgevingen en PRoot	PRoot installeren	pkg install proot-distro	
+Linux omgevingen en PRoot	Hulp	proot-distro --help	proot-distro
+Linux omgevingen en PRoot	OCI-image zoeken	proot-distro search ubuntu	proot-distro
+Linux omgevingen en PRoot	Ubuntu installeren	proot-distro install ubuntu:24.04	proot-distro
+Linux omgevingen en PRoot	Ubuntu openen	proot-distro login ubuntu	proot-distro
+Linux omgevingen en PRoot	Een commando uitvoeren	proot-distro login ubuntu -- /bin/uname -a	
+Linux omgevingen en PRoot	Containers	proot-distro list	proot-distro
+Linux omgevingen en PRoot	Images in cache	proot-distro list --image	proot-distro
+Linux omgevingen en PRoot	Lopende PRoot processen	proot-distro ps	proot-distro
+Linux omgevingen en PRoot	Onderliggend commando	proot-distro login ubuntu --get-proot-cmd	
+Linux omgevingen en PRoot	Entrypoint uitvoeren	proot-distro run ubuntu -- /bin/echo hallo	
+Linux omgevingen en PRoot	Container verwijderen: gegevensverlies	proot-distro remove ubuntu	
+Linux omgevingen en PRoot	Reset: gegevensverlies	proot-distro reset ubuntu	
+Linux omgevingen en PRoot	Debian zoeken	proot-distro search debian	proot-distro
+Linux omgevingen en PRoot	Debian voorbeeld, tag controleren	proot-distro install debian:bookworm	
+Veiligheid en encryptie	OpenSSL versie	openssl version	openssl gnupg openssh nmap
+Veiligheid en encryptie	Willekeurige sleutel	openssl rand -hex 32	openssl gnupg openssh nmap
+Veiligheid en encryptie	Hash	openssl dgst -sha256 test.txt	
+Veiligheid en encryptie	Bestand versleutelen met wachtwoord	openssl enc -aes-256-cbc -pbkdf2 -salt -in test.txt -out test.enc	
+Veiligheid en encryptie	Ontsleutelen	openssl enc -d -aes-256-cbc -pbkdf2 -in test.enc -out hersteld.txt	
+Veiligheid en encryptie	Sterke SSH sleutel	ssh-keygen -t ed25519 -a 100	
+Veiligheid en encryptie	Fingerprint	ssh-keygen -lf ~/.ssh/id_ed25519.pub	openssh rsync python tmux
+Veiligheid en encryptie	SSH map rechten	chmod 700 ~/.ssh	openssh rsync python tmux
+Veiligheid en encryptie	Privésleutel rechten	chmod 600 ~/.ssh/id_ed25519	openssh rsync python tmux
+Veiligheid en encryptie	Private standaardrechten	umask 077	
+Veiligheid en encryptie	Rechten inspecteren	stat -c '%a %n' ~/.ssh	
+Veiligheid en encryptie	Wereld-schrijfbare bestanden	find ~ -type f -perm -o+w	openssl gnupg openssh nmap
+Veiligheid en encryptie	Onbedoelde wijzigingen	git status --short	git
+Veiligheid en encryptie	HTTPS eisen	curl --proto '=https' --tlsv1.2 -I https://example.com	
+Veiligheid en encryptie	Bestandscontrole	sha256sum -c checksums.txt	
+Veiligheid en encryptie	GnuPG indien geïnstalleerd	gpg --version	openssl gnupg openssh nmap
+Veiligheid en encryptie	GPG sleutel genereren	gpg --full-generate-key	
+Veiligheid en encryptie	Publieke sleutel exporteren	gpg --armor --export gebruiker@example.com	

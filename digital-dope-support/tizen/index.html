@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="nl">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ASK HELP DDA TV</title>
+    <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+    <section id="loading-view" class="view">
+        <div class="loading">
+            <img src="icon.png" alt="" class="logo">
+            <h1>ASK HELP DDA</h1>
+            <p>Bezig met laden…</p>
+        </div>
+    </section>
+
+    <section id="login-view" class="view hidden">
+        <div class="login-wrap">
+            <form id="login-form" class="card login-card" autocomplete="off">
+                <img src="icon.png" alt="" class="logo">
+                <h1>ASK HELP DDA</h1>
+                <p class="subtitle">Chat met support op je tv</p>
+                <label for="email">E-mailadres</label>
+                <input id="email" type="email" inputmode="email" autocomplete="username" spellcheck="false">
+                <label for="password">Wachtwoord</label>
+                <input id="password" type="password" autocomplete="current-password">
+                <button id="login-btn" type="submit" class="primary">Inloggen</button>
+                <p id="login-error" class="error" role="alert"></p>
+                <p class="hint">Bedien met de pijltjes en de OK-knop van je afstandsbediening.</p>
+            </form>
+        </div>
+    </section>
+
+    <section id="list-view" class="view hidden">
+        <header class="topbar">
+            <div class="brand">
+                <img src="icon.png" alt="" class="brand-icon">
+                <div>
+                    <h1>ASK HELP DDA</h1>
+                    <p id="who" class="who"></p>
+                </div>
+            </div>
+            <div class="top-actions">
+                <div class="support-state" id="support-state">
+                    <span id="support-dot" class="dot"></span>
+                    <span id="support-text">Support-status laden…</span>
+                </div>
+                <button id="logout-btn" type="button">Uitloggen</button>
+            </div>
+        </header>
+        <main class="list-layout">
+            <div class="conversations">
+                <div class="list-head">
+                    <h2>Gesprekken</h2>
+                    <button id="new-chat-btn" type="button" class="primary">Nieuw gesprek</button>
+                </div>
+                <p id="list-error" class="error" role="alert"></p>
+                <div id="ticket-list" class="ticket-list"></div>
+                <p id="list-empty" class="empty hidden">Nog geen gesprekken. Start een nieuw gesprek met support.</p>
+            </div>
+            <aside class="welcome">
+                <h2>Hulp nodig?</h2>
+                <p>Start een gesprek en stuur een bericht. Support ziet je vraag en antwoordt zodra iemand online is.</p>
+                <p class="muted">Dit is de tv-versie. Foto's, bestanden en schermdeling gebruik je in de app op je telefoon of tablet.</p>
+            </aside>
+        </main>
+    </section>
+
+    <section id="chat-view" class="view hidden">
+        <header class="topbar chat-topbar">
+            <button id="chat-back" type="button" class="icon-button">← Terug</button>
+            <div class="chat-heading">
+                <h2 id="chat-title">Gesprek met support</h2>
+                <span id="chat-status" class="status-badge">Open</span>
+            </div>
+            <div class="top-actions">
+                <button id="chat-close" type="button">Sluiten</button>
+                <button id="chat-delete" type="button" class="danger">Verwijderen</button>
+            </div>
+        </header>
+        <div id="messages" class="messages" role="log" aria-live="polite"></div>
+        <p id="chat-error" class="error chat-error" role="alert"></p>
+        <form id="message-form" class="composer" autocomplete="off">
+            <input id="message-input" type="text" maxlength="2000" placeholder="Typ een bericht…">
+            <button id="send-btn" type="submit" class="primary">Versturen</button>
+        </form>
+    </section>
+
+    <div id="modal" class="modal hidden">
+        <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+            <h2 id="modal-title"></h2>
+            <p id="modal-text"></p>
+            <div class="modal-actions">
+                <button id="modal-cancel" type="button">Annuleren</button>
+                <button id="modal-ok" type="button" class="danger">Doorgaan</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="toast" class="toast" role="status"></div>
+
+    <script src="js/core.js"></script>
+    <script src="js/firebase.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

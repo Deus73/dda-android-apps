@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">DDA Support</string>
+    <string name="channel_name">DDA Support</string>
+    <string name="header_title">DDA Support</string>
+    <string name="header_subtitle">Vraag hulp van het DDA-team</string>
+    <string name="status_ready">Verbonden met DDA Ask Help</string>
+    <string name="status_sending">Bericht verzenden…</string>
+    <string name="status_sent">Bericht afgeleverd aan DDA Ask Help</string>
+    <string name="status_received">Nieuw antwoord van DDA Ask Help</string>
+    <string name="status_missing_peer">DDA Ask Help is niet geïnstalleerd op dit apparaat.</string>
+    <string name="empty_state">Stel je vraag. Een medewerker van DDA reageert via DDA Ask Help.</string>
+    <string name="hint_message">Typ je bericht…</string>
+    <string name="send">Versturen</string>
+    <string name="quick_1">Status van mijn aanvraag</string>
+    <string name="quick_2">Ik kom er niet in</string>
+    <string name="quick_3">Contact opnemen</string>
+    <string name="you_label">Jij</string>
+    <string name="peer_label">DDA</string>
+    <string name="time_now">nu</string>
+    <string name="peer_app">DDA Ask Help</string>
+    <string name="composer_label">Bericht</string>
+    <string name="notif_channel_messages">Berichten</string>
+    <string name="notif_channel_updates">Updates</string>
+    <string name="notif_new_message">Nieuw bericht van DDA Ask Help</string>
+    <string name="notif_open">Openen</string>
+    <string name="update_check">Controleer op updates</string>
+    <string name="update_checking">Controleren op updates…</string>
+    <string name="update_available">Update beschikbaar</string>
+    <string name="update_now">Update nu</string>
+    <string name="update_latest">Je gebruikt de nieuwste versie</string>
+    <string name="update_failed">Updatecontrole mislukt. Controleer je verbinding.</string>
+    <string name="update_no_server">Geen update-server ingesteld.</string>
+</resources>
